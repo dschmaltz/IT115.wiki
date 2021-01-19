@@ -1,3 +1,3 @@
 Welcome to the IT115 wiki on The Evolution of Windows.  
 
-Windows version 1-5 [GitHub](https://github.com/Alannao/evolution_of_windows_wiki))
+    Windows version 1-5 [GitHub](https://github.com/Alannao/evolution_of_windows_wiki))
